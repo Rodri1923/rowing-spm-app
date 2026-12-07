@@ -6,6 +6,8 @@
 
 🔗 **Demo en vivo:** https://rodri1923.github.io/rowing-spm-app/
 
+<p align="center"><img src="docs/screenshot.png" alt="SPM Tracker: pantalla de entreno" width="280"></p>
+
 ## 📋 Descripción
 Herramienta de uso en campo: el entrenador tapea la pantalla en cada remada y la app convierte el intervalo entre taps en SPM, evaluando además la estabilidad del ritmo. Pensada para funcionar de forma confiable al aire libre, con una sola mano, en una lancha en movimiento y con alta luminosidad.
 

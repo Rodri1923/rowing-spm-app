@@ -6,6 +6,8 @@
 
 🔗 **Live demo:** https://rodri1923.github.io/rowing-spm-app/
 
+<p align="center"><img src="docs/screenshot.png" alt="SPM Tracker: training screen" width="280"></p>
+
 ## 📋 Overview
 A field-use tool: the coach taps the screen on every stroke, and the app converts the interval between taps into SPM and evaluates how stable the rhythm is. Built to work reliably outdoors, one-handed, on a moving boat, in full sunlight.
 
